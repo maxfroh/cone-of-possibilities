@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Cone of Possibilities</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <!-- Google Fonts -->
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Noto+Sans+SC:wght@100..900&display=swap"
+    rel="stylesheet">
+  <script src="https://kit.fontawesome.com/2b62b7b9ba.js" crossorigin="anonymous"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script> -->
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+</head>
+
+<body>
+    <main>
+        <div class="container d-flex justify-content-center align-items-center"
+            style="min-height: 100dvh; padding-block: 2dvh;">
+            <div class="row w-100 justify-content-center align-items-center">
+                <div class="col-12 col-md-5">
+                    <div class="row">
+                        <div class="col">
+                            <div class="row justify-content-center align-items-center">
+                                <div class="col-6">
+                                    <fieldset class="border rounded-3 p-2 p-sm-2 mb-2">
+                                        <legend class="float-none w-auto px-2 mb-0">Preposterous</legend>
+                                        <div class="d-flex flex-column align-items-center text-center">
+                                            <input type="text" id="preposterous-label" name="preposterous-label"
+                                                maxlength="40" size="22" placeholder="Label"
+                                                aria-label="label for preposterous">
+                                        </div>
+                                        <hr class="field-hr">
+                                        <div class="d-flex flex-column align-items-center text-center">
+                                            <textarea id="preposterous-text" name="preposterous-text" rows="2" cols="30"
+                                                maxlength="140" placeholder="Text"
+                                                aria-label="text for preposterous"></textarea>
+                                        </div>
+                                    </fieldset>
+                                </div>
+                                <div class="col-6">
+                                    <fieldset class="border rounded-3 p-2 p-sm-2 mb-2">
+                                        <legend class="float-none w-auto px-2 mb-1">Possible</legend>
+                                        <div class="d-flex flex-column align-items-center text-center">
+                                            <input type="text" id="possible-label" name="possible-label" maxlength="40"
+                                                size="22" placeholder="Label" aria-label="label for possible">
+                                        </div>
+                                        <hr class="field-hr">
+                                        <div class="d-flex flex-column align-items-center text-center">
+                                            <textarea id="possible-text" name="possible-text" rows="2" cols="30"
+                                                maxlength="140" placeholder="Text"
+                                                aria-label="text for possible"></textarea>
+                                        </div>
+                                    </fieldset>
+                                </div>
+                                <div class="col-6">
+                                    <fieldset class="border rounded-3 p-2 p-sm-2 mb-2">
+                                        <legend class="float-none w-auto px-2 mb-1">Plausible</legend>
+                                        <div class="d-flex flex-column align-items-center text-center">
+                                            <input type="text" id="plausible-label" name="plausible-label"
+                                                maxlength="40" size="22" placeholder="Label"
+                                                aria-label="label for plausible">
+                                        </div>
+                                        <hr class="field-hr">
+                                        <div class="d-flex flex-column align-items-center text-center">
+                                            <textarea id="plausible-text" name="plausible-text" rows="2" cols="30"
+                                                maxlength="140" placeholder="Text"
+                                                aria-label="text for plausible"></textarea>
+                                        </div>
+                                    </fieldset>
+                                </div>
+                                <div class="col-6">
+                                    <fieldset class="border rounded-3 p-2 p-sm-2 mb-2">
+                                        <legend class="float-none w-auto px-2 mb-1">Probable</legend>
+                                        <div class="d-flex flex-column align-items-center text-center">
+                                            <input type="text" id="probable-label" name="probable-label" maxlength="40"
+                                                size="22" placeholder="Label" aria-label="label for probable">
+                                        </div>
+                                        <hr class="field-hr">
+                                        <div class="d-flex flex-column align-items-center text-center">
+                                            <textarea id="probable-text" name="probable-text" rows="2" cols="30"
+                                                maxlength="140" placeholder="Text"
+                                                aria-label="text for probable"></textarea>
+                                        </div>
+                                    </fieldset>
+                                </div>
+                                <div class="col-6">
+                                    <fieldset class="border rounded-3 p-2 p-sm-2 mb-2">
+                                        <legend class="float-none w-auto px-2 mb-1">Projected</legend>
+                                        <div class="d-flex flex-column align-items-center text-center">
+                                            <input type="text" id="projected-label" name="projected-label"
+                                                maxlength="40" size="22" placeholder="Label"
+                                                aria-label="label for projected">
+                                        </div>
+                                        <hr class="field-hr">
+                                        <div class="d-flex flex-column align-items-center text-center">
+                                            <textarea id="projected-text" name="projected-text" rows="2" cols="30"
+                                                maxlength="140" placeholder="Text"
+                                                aria-label="text for projected"></textarea>
+                                        </div>
+                                    </fieldset>
+                                </div>
+                                <div class="col-6">
+                                    <fieldset class="border rounded-3 p-2 p-sm-2 mb-2">
+                                        <legend class="float-none w-auto px-2 mb-1">Preferable</legend>
+                                        <div class="d-flex flex-column align-items-center text-center">
+                                            <input type="text" id="preferable-label" name="preferable-label"
+                                                maxlength="40" size="22" placeholder="Label"
+                                                aria-label="label for preferable">
+                                        </div>
+                                        <hr class="field-hr">
+                                        <div class="d-flex flex-column align-items-center text-center">
+                                            <textarea id="preferable-text" name="preferable-text" rows="2" cols="30"
+                                                maxlength="140" placeholder="Text"
+                                                aria-label="text for preferable"></textarea>
+                                        </div>
+                                    </fieldset>
+                                </div>
+                                <div class="col-6">
+                                    <fieldset class="border rounded-3 p-2 p-sm-2 mb-2">
+                                        <legend class="float-none w-auto px-2 mb-1">Potential</legend>
+                                        <div class="d-flex flex-column align-items-center text-center">
+                                            <input type="text" id="potential-label" name="potential-label"
+                                                maxlength="40" size="22" placeholder="Label"
+                                                aria-label="label for potential">
+                                        </div>
+                                        <hr class="field-hr">
+                                        <div class="d-flex flex-column align-items-center text-center">
+                                            <textarea id="potential-text" name="potential-text" rows="2" cols="30"
+                                                maxlength="140" placeholder="Text"
+                                                aria-label="text for potential"></textarea>
+                                        </div>
+                                    </fieldset>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="mt-0">
+                    <div class="row w-100 justify-content-center align-items-center">
+                        <div class="col d-flex flex-column align-items-center text-center">
+                            <button class="btn btn-primary" type="button" id="reset-btn">Reset</button>
+                        </div>
+                        <div class="col d-flex flex-column align-items-center text-center">
+                            <button class="btn btn-primary" type="button" id="save-btn">Save</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-7 d-flex justify-content-center align-items-center p-0" id="svg-container"
+                    style="aspect-ratio: 3 / 2;"></div>
+            </div>
+        </div>
+    </main>
+    <script type="module" src="main.js"></script>
+</body>
